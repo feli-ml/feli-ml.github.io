@@ -5,7 +5,7 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  base='/feli-ml.github.io/',
+  base='/',
   return {
     plugins: [
       react(),
